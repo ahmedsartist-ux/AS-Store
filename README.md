@@ -11,7 +11,7 @@
 | جهازك | الملف |
 |---|---|
 | أي ماك (Apple Silicon و Intel) — macOS 13 أو أحدث | [**AS-Store-mac.zip**](https://github.com/ahmedsartist-ux/AS-Store/releases/latest/download/AS-Store-mac.zip) |
-| ويندوز 10 / 11 (64-bit) | [**AS-Store-windows.zip**](https://github.com/ahmedsartist-ux/AS-Store/releases/latest/download/AS-Store-windows.zip) |
+| ويندوز 10 / 11 — 64 بت | [**AS-Store-windows.zip**](https://github.com/ahmedsartist-ux/AS-Store/releases/latest/download/AS-Store-windows.zip) |
 
 أو افتح صفحة البرامج: **[ahmedsartist-ux.github.io](https://ahmedsartist-ux.github.io)**
 
